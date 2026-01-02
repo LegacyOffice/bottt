@@ -1,0 +1,84 @@
+.navbar {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: calc(100% - 40px);
+    max-width: 1200px;
+    height: 70px;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    padding: 0 30px;
+}
+
+.navContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.navLogo {
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.navLogo span:first-child {
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+}
+
+.logoSub {
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.5);
+    margin-top: -5px;
+    letter-spacing: 0.2em;
+}
+
+.navLinks {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.navLink {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.7);
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.navLink:hover {
+    color: white;
+}
+
+.navLink.active {
+    color: var(--primary);
+}
+
+.highlight {
+    padding: 10px 20px;
+    background: var(--gradient-accent);
+    border-radius: 50px;
+    color: white !important;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(112, 0, 255, 0.3);
+}
+
+.highlight:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(112, 0, 255, 0.5);
+}
+
+@media (max-width: 768px) {
+    .navLinks {
+        display: none;
+        /* In a real app we'd add a mobile menu */
+    }
+}

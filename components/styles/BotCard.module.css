@@ -1,0 +1,96 @@
+.botCard {
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    cursor: pointer;
+    height: 100%;
+}
+
+.botCard:hover {
+    transform: translateY(-10px) scale(1.02);
+    border-color: rgba(0, 242, 255, 0.3);
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.5), 0 0 20px rgba(0, 242, 255, 0.1);
+}
+
+.botIcon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    height: 70px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 18px;
+    transition: all 0.3s ease;
+}
+
+.botCard:hover .botIcon {
+    background: rgba(0, 242, 255, 0.1);
+    transform: rotate(5deg);
+}
+
+.botContent {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.botCategory {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--primary);
+    letter-spacing: 0.1em;
+    margin-bottom: 8px;
+}
+
+.botName {
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: white;
+}
+
+.botDescription {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.6);
+    margin-bottom: 24px;
+}
+
+.botFeatures {
+    margin-bottom: 30px;
+    flex-grow: 1;
+}
+
+.featureItem {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.featureCheck {
+    color: var(--primary);
+    font-weight: bold;
+}
+
+.botLink {
+    margin-top: auto;
+    padding: 12px 24px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    text-align: center;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.botLink:hover {
+    background: white;
+    color: black;
+}
