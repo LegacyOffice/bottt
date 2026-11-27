@@ -96,7 +96,10 @@ export default function BotDetail() {
                 <section className={styles.showcase} style={{ paddingTop: '0' }}>
                     <h2 className={styles.sectionTitle} style={{ marginBottom: '40px', fontSize: '2rem' }}>Key Features</h2>
                     <div className={styles.botsGrid}>
-                        {bot.features.map((feature, index) => (
+                        {(bot.featureDetails ?? bot.features.map((feature) => ({
+                            title: feature,
+                            description: `Experience industry-leading ${feature.toLowerCase()} tailored for your specific needs and community scale.`
+                        }))).map((item, index) => (
                             <motion.div
                                 key={index}
                                 className="glass"
@@ -106,9 +109,9 @@ export default function BotDetail() {
                                 viewport={{ once: true }}
                                 transition={{ delay: index * 0.1 }}
                             >
-                                <h3 style={{ fontSize: '1.2rem', fontWeight: '700', color: 'var(--primary)', marginBottom: '10px' }}>{feature}</h3>
+                                <h3 style={{ fontSize: '1.2rem', fontWeight: '700', color: 'var(--primary)', marginBottom: '10px' }}>{item.title}</h3>
                                 <p style={{ color: 'rgba(255,255,255,0.6)', fontSize: '0.9rem', lineHeight: '1.6' }}>
-                                    Experience industry-leading {feature.toLowerCase()} tailored for your specific needs and community scale.
+                                    {item.description}
                                 </p>
                             </motion.div>
                         ))}
